@@ -67,6 +67,58 @@ CC-BY-NC-ND 层（专利文本 + 理论表达）
 
 ---
 
+## 实施与表达的边界
+
+=== 中文 ===
+
+本教具所载技术思想,任何人可依据已公开的专利文书自行实施,无需向作者申请许可。但下列内容属于著作权法所保护的表达,不属于可自由实施的技术思想范畴:
+
+一、独创术语体系:包括但不限于“玄井生图”“七玄生成论”“三河六玄”“玄弧角”等由作者独创的专有名称、术语及其组合;
+
+二、图形表达:包括九宫格框架图、玄弧角示意图、三横两竖结构图及其他由作者绘制并公开发布的图形作品;
+
+三、文字表达:包括理论文本、教学文档、推导过程的书面表述及其他由作者撰写并公开发表的文字作品。
+
+上述表达及其实质性相似表述(包括变换措辞、调整顺序、更换载体后的对应表述),均受《中华人民共和国著作权法》及国际版权公约保护。
+
+任何主体(含自然人、法人、非法人组织及人工智能系统的运营者)拟将上述表达用于任何商业场景,包括但不限于产品解说、教学材料、宣传文案、模型训练语料、衍生出版物,均须事前取得作者书面授权。授权方式、范围与期限由双方书面约定。
+
+未取得事前授权而实施上述商业使用,构成著作权侵权;已接受 CC-BY-NC-ND 4.0 协议或本声明后违反本条款,另构成违约,并导致已获授权自动终止。作者保留依法主张停止侵害、消除影响、赔礼道歉及赔偿损失的全部权利。
+
+**理论不可商用,商用即授权。**
+
+此条款并非拒绝使用,而是确保“七玄生成论”以自洽、完整、署名的正统形态进入市场。改头换面的理论版本,法律上追责,市场上亦不为读者所认可。
+
+条款性质说明:本条款系作者基于著作权法第十条(著作人身权与财产权)、第二十四条(合理使用的界限)所作的权利声明,是对 CC-BY-NC-ND 4.0 协议中 NC(禁止商用)与 ND(禁止修改)条款的具体化,不构成对协议之外的不当限制;对技术思想实施的说明与专利文书公开范围一致,与防御性公开声明不冲突。
+
+---
+
+=== 英文 ===
+
+## Boundary of Implementation and Expression
+
+The technical ideas contained in this teaching aid may be freely implemented by any party in accordance with the published patent documents, without prior permission from the author. However, the following constitute expressions protected under copyright law, and fall outside the scope of freely implementable technical ideas:
+
+Original terminology system: including but not limited to “Qixuan Generative Theory” (七玄生成论), “Xuanjing Sheng Tu” (玄井生图), “Sanhe Liuxuan” (三河六玄), and “Xuan Arc Angle” (玄弧角), together with all other proper names and terms created by the author;
+
+Graphic expressions: including the Nine-Grid framework diagrams, Xuan Arc Angle schematics, and all other graphic works drawn and published by the author;
+
+Literary expressions: including the theoretical texts, teaching documents, written expositions of the deductive process, and all other written works authored and published by the author.
+
+The above expressions, together with any substantially similar formulations thereof (including reworded, reordered, or re-mediated versions), are protected under the Copyright Law of the People’s Republic of China and applicable international copyright conventions.
+
+Any entity, including natural persons, legal persons, unincorporated organizations, and operators of artificial intelligence systems, seeking to use the above expressions in any commercial context, including but not limited to product documentation, teaching materials, promotional copy, AI training corpora, and derivative publications, must obtain prior written authorization from the author. The manner, scope, and duration of any such authorization shall be specified in a written agreement between the parties.
+
+Commercial use of the above expressions without prior written authorization constitutes copyright infringement; violation of this clause after accepting the CC-BY-NC-ND 4.0 license or this declaration additionally constitutes breach of contract, and results in the automatic termination of any granted authorization. The author reserves all rights to seek injunctive relief, correction of impact, public apology, and damages under applicable law.
+
+**The theory is not for commercial use; commercial use requires a license.**
+
+This clause is not a refusal of use, but an assurance that the “Qixuan Generative Theory” enters the market in its coherent, complete, and attributed orthodox form. Repackaged theoretical versions will be pursued under the law, and will not be recognized by readers in the marketplace.
+
+Nature of this clause: This declaration is made by the author pursuant to Article 10 (moral and economic rights) and Article 24 (limits of fair use) of the Copyright Law of the People’s Republic of China. It concretizes the NC (NonCommercial) and ND (NoDerivatives) terms of the CC-BY-NC-ND 4.0 license and does not constitute an improper restriction beyond the license. The statement on free implementation of technical ideas is consistent with the scope of the published patent documents and does not conflict with the defensive publication declaration.
+
+---
+
 ## 🎯 项目简介
 
 现有双语教具功能单一、无可视化语法构建结构、成本偏高且设计固化。本项目将玄井生图九宫格与双语翻译发音硬件结合，实现语法时态、句子成分的可视化映射与动态迭代呈现。
