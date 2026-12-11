@@ -1,5 +1,6 @@
-# Bilingual-Pronunciation-Teaching-Aid.md
+# Bilingual-Pronunciation-Teaching-Aid
 玄井生图双语翻译发音教具
+
 ### 一种基于玄井生图（九宫格·三横两竖）的双语翻译发音教具 —— 实用新型专利文本开源
 
 **发明人：韦朋辰**
