@@ -1,4 +1,4 @@
-# Bilingual-Pronunciation-Teaching-Aid.md
+# Bilingual-Pronunciation-Teaching-Aid
 
 # 玄井生图双语翻译发音教具
 
@@ -54,10 +54,12 @@
 
 ## 🎓 教学流程
 
-输入文段（教具键盘 / APP） → 病句修正 → 双语翻译
-↓
+输入文段（教具键盘 / APP）
+    ↓
+病句修正 → 双语翻译
+    ↓
 玄井生图可视化映射（玄弧角高亮 + 双螺旋动态呈现）
-↓
+    ↓
 双语发音输出 → 学习反馈
 
 ## 🛠️ 自由调整范围
